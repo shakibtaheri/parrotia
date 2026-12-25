@@ -1,4 +1,4 @@
-import { Disease, Locale } from "@/lib/types";
+import type { Disease, Locale } from "@/lib/types";
 import Container from "../Container";
 
 import { pick } from "@/lib/localize";
@@ -18,7 +18,7 @@ export default function DiseaseManagement({
   return (
     <section
       id="management"
-      aria-labelledby="management-heading"
+      aria-labelledby="management-tab"
       className="border-t border-line"
     >
       <Container className="py-16 md:py-24">

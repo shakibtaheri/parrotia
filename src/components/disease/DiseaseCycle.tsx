@@ -15,7 +15,7 @@ export default async function DiseaseCycle({
 }: DiseaseCycleProps) {
   const translate = await getTranslations("DiseaseCycle");
   const { cycle } = disease;
-  console.log(cycle.steps.length);
+
   return (
     <section
       id="diseaseCycle"
